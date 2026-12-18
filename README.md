@@ -1,52 +1,23 @@
-# Projeto-TCC
+# Projeto TCC — Faculdade Impacta Tecnologia
 
-### O QUE É
-Esse projeto e um TCC feito no termino do curso de analise e desenvolvimento de sistema na faculdade impacta de tecnologia onde ele apresenta um serviço de agendamento via Web junto com um BOT de telegram para uma barbearia chamada 'Tom Barbearia'
+Projeto acadêmico de conclusão do curso de Análise e Desenvolvimento de Sistemas: proposta de um serviço de agendamento para barbearias, com interface web e integração com um bot do Telegram.
 
-### A QUEM SE DESTINA / OBJETIVO
-Este projeto é destina para barbearias
+## Objetivo
+Explorar a digitalização do processo de agendamento, aplicando conceitos de desenvolvimento web, banco de dados e integração entre serviços.
 
-### INSTALAÇÃO LOCAL
-• Instale python, flask e uma IDE de sua preferencia;
+## Contexto técnico
+O repositório preserva artefatos históricos do projeto, incluindo dependências Python e Flask, configuração de execução Gunicorn e arquivos de ambiente. A documentação original também descrevia tecnologias PHP (Flight, Medoo e Twig); essa descrição histórica não comprova que todas estejam presentes nesta versão.
 
-• Em seu servidor local baixe o projeto usando `git clone`;
+## Estrutura atual
+| Caminho | Finalidade |
+| --- | --- |
+| `requirements.txt` | Dependências Python históricas |
+| `Procfile` | Configuração de execução Gunicorn |
+| `package.json` | Metadados e dependências JavaScript |
+| `Lib/`, `Scripts/`, `include/`, `pyvenv.cfg` | Artefatos de ambiente preservados |
 
+## Estado do projeto
+Acervo acadêmico. O `Procfile` referencia `main:app`, mas o arquivo de entrada `main.py` não foi encontrado na raiz. Não há uma execução reproduzível confirmada nesta versão. O projeto precisa recuperar os fontes próprios, recriar o ambiente virtual e revisar as dependências antes de ser executado ou implantado.
 
-### CONVENÇÕES
-Convenções adotadas no ambiente de trabalho para o projeto tombarbearia:
-* Regra para nome de classes e tabelas e colunas em um db: **_primeiroNome_**
-* Para as tabelas devem possuir 's' no final;
-* Todas as `classes` devem ser representadas por um substantivos e não um verbo: Clientes, Contatos, Perfil, Configurações etc;
-* Todos os `metodos` devem ser representadas por um verbo ou frases verbais no infinitivo: salvarStatus, editarPagina, remover etc;
-* Regra para nome de links: **_editar/pagina/souUmLink_**;
-
-
-
-
-
-### BIBLIOTECAS DO PROJETO
-* Usamos o [ Flight framework ](http://flightphp.com/) como framework para rotas, porque tem um desempenho melhor que o Slim Framework ou outros top de linha;
-
-* Banco de dados SQLite e biblioteca [ Medoo ](http://sqliteonline.com). O Medoo é de longe a melhor library que ja conheci. A regra de outro é que suas clases não podem de maneira alguma ficarem dentro de classes e ou funções;
-
-* Sistema de template: o [ Twig ](http://twig.sensiolabs.org) para gerenciar e separar com mais segurança as views, mais abaixo você encontra um tópico falando um pouco mais dessa escolha;
-
-* A biblioteca para detectar navegador, sistema operacional e dispositivo: [ PHP Browser Detector ](https://github.com/sinergi/php-browser-detector);
-
-
-
-### BANCO DE DADOS
-Medoo é sem dúvidas a ORM mais simples que eu já pude conhecher na vida.
-Você pode estudar a aplicação de login desenvolvida e consultar o guia oficial em: [ medoo.in ](http://medoo.in).
-
-### SISTEMA DE TEMPLATE
-Escolhi twig pela facilidade de aprendizado, por ter usado bastante com microframeworks também. Se você olhar uma [ folha de resumo ](https://s-media-cache-ak0.pinimg.com/originals/9b/7c/f0/9b7cf0ed69f91af8bdbf3d55ec5f893e.jpg) sobre o twig dá pra tirar muitas dúvidas, contudo, se você já está acostumado com com o Smarty por exemplo pode substituir.
-
-----------------------------
-#### SE VOCÊ CHEGOU ATÉ AQUI
-Muito obrigado pela atenção
-
-#### SOBRE O AUTOR/ORGANIZADOR
-Ênio Henrique Ferreira Alves de Souza
-
-enio.henrique12@gmail.com
+## English
+An academic capstone exploring web-based booking and Telegram bot integration for a barbershop. This repository is a historical snapshot; a reproducible run is not currently confirmed.
